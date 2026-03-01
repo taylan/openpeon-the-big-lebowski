@@ -1,0 +1,1023 @@
+{
+  "cesp_version": "1.0",
+  "name": "the-big-lebowski",
+  "display_name": "The Big Lebowski",
+  "version": "1.0.0",
+  "description": "The Dude abides. Iconic lines from The Big Lebowski.",
+  "author": {
+    "name": "Taylan Aydinli",
+    "github": "taylanaydinli"
+  },
+  "license": "CC-BY-NC-4.0",
+  "language": "en",
+  "source_repo": "taylan/openpeon-the-big-lebowski",
+  "icon": "icons/pack.png",
+  "categories": {
+    "session.start": {
+      "sounds": [
+        {
+          "file": "sounds/001-the-dude-abides.mp3",
+          "label": "The Dude abides.",
+          "sha256": "bf7677e888541c4619059d6f91eba5bb786236b91ea8ece51bb8463a4dbe0799"
+        },
+        {
+          "file": "sounds/003-im-the-dude.mp3",
+          "label": "I'm the Dude, man.",
+          "sha256": "ac1e51f7b9cdbcf878076481cdb56571a3f0c213a217755008332c5940d5b404"
+        },
+        {
+          "file": "sounds/108-are-you-ready-to-be-fucked-man.mp3",
+          "label": "Are you ready to be fucked, man?",
+          "sha256": "afac1d7844e7f9f761760662d35c6144be8183b95803641a23a1b5c166109212"
+        },
+        {
+          "file": "sounds/148-lets-get-down-to-cases.mp3",
+          "label": "Alright Mr. Lebowski. Let's get down to cases.",
+          "sha256": "89f8dc1a002cc2c8786d823cb3391e244bbd6ec8d1734f507e7edc368109fde8"
+        },
+        {
+          "file": "sounds/196-lets-go-get-us-a-lane.mp3",
+          "label": "Come on, Donny. Let's go get us a lane.",
+          "sha256": "d7372adef1befdbb5f4744c747d3448b93f18ab6839790f4b3d87e4d64e6d19b"
+        },
+        {
+          "file": "sounds/228-tell-me-about-yourself-jeffrey.mp3",
+          "label": "Tell me about yourself, Jeffrey.",
+          "sha256": "b39a02841b56f061b82fe58fcfba5c52fc6e18a3fa5f9c46c6a0302199ec6439"
+        },
+        {
+          "file": "sounds/246-the-dude-abides.mp3",
+          "label": "The Dude abides.",
+          "sha256": "26771cc104725e01d0c080e9bdef5235243ae90806efd85fcb4a86cc7bc1a053"
+        }
+      ]
+    },
+    "task.acknowledge": {
+      "sounds": [
+        {
+          "file": "sounds/006-fuckin-a.mp3",
+          "label": "Fuckin' A.",
+          "sha256": "a50e420df169a2536cbbcbd03395626fd92fb1b1a23687d9c5206145c52eebb9"
+        },
+        {
+          "file": "sounds/007-far-out.mp3",
+          "label": "Far out.",
+          "sha256": "006632c992517e924b3563e2163dcefd71310fc85c3325570e35d6640d27d240"
+        },
+        {
+          "file": "sounds/008-i-can-get-you-a-toe.mp3",
+          "label": "I can get you a toe.",
+          "sha256": "8f7ad10327b5585ea47702d56288f3d1a6f1d849896ae209897e78f650ef8176"
+        },
+        {
+          "file": "sounds/010-thats-fucking-interesting-man.mp3",
+          "label": "That's fucking interesting, man, that's fucking interesting.",
+          "sha256": "6b133260505af4788cd46cd1408c13b93ce4d1f2fa4930644ce51194d1bd840e"
+        },
+        {
+          "file": "sounds/047-okay-then.mp3",
+          "label": "Okay then.",
+          "sha256": "6d17a8a65325af8a23d00bcde8cfa02932818a47f0a796ac30f35ce3e55ff004"
+        },
+        {
+          "file": "sounds/069-thats-marvelous.mp3",
+          "label": "That's marvelous.",
+          "sha256": "dc3a8d0666f398e46a4de66896200cf63045606f712fc809910b55c1288979cc"
+        },
+        {
+          "file": "sounds/073-mark-it-zero-next-frame.mp3",
+          "label": "Mark it zero. Next frame.",
+          "sha256": "e6a2dcd2ac348ff5b12dcb3bd347f5ab594f760c5c96de189e95bfa7941693d4"
+        },
+        {
+          "file": "sounds/088-ill-be-there-man.mp3",
+          "label": "I'll be there, man.",
+          "sha256": "bd0b68865218836d577c3dccd057650ee31831b0e385ddf7d5ec49f9a05cf119"
+        },
+        {
+          "file": "sounds/092-sure-that-and-a-pair-of-testicles.mp3",
+          "label": "Sure, that and a pair of testicles.",
+          "sha256": "a664d516bf4b810ec590c463afe1934e63875a0c8f9c857816b773e831200362"
+        },
+        {
+          "file": "sounds/095-oh-fucking-a.mp3",
+          "label": "Oh, fucking A.",
+          "sha256": "9bc4fcea7197087c6ea614797c8d574df093da33cafd0f10423ec65e0d6b3f54"
+        },
+        {
+          "file": "sounds/102-i-am-the-walrus.mp3",
+          "label": "I Am the Walrus.",
+          "sha256": "30b84a41eb4707950430f72f7f2ef875b2ca6d7fa7755dbe7b52025964eeb086"
+        },
+        {
+          "file": "sounds/107-have-it-your-way.mp3",
+          "label": "Have it your way.",
+          "sha256": "24d9ee42183900fa053e0d692a7b1f3e407a333130c72eac2caefb774fe58c61"
+        },
+        {
+          "file": "sounds/111-you-said-it-man.mp3",
+          "label": "You said it, man.",
+          "sha256": "20361ef895d813f6ed6a9431c56f504699c66ba098c9db839b700ee6ed9b1fc2"
+        },
+        {
+          "file": "sounds/116-report-back-when-its-done.mp3",
+          "label": "Report back to us as soon as it's done.",
+          "sha256": "e1d4509533550eb447b4743ae1bb619e36173475ad3d28ff818d49d0e8b2bbfd"
+        },
+        {
+          "file": "sounds/151-natural-zesty-enterprise.mp3",
+          "label": "It can be a natural, zesty enterprise.",
+          "sha256": "58d3af026088f481c53da0d3bf8b4cc881e73958dd23b005b720e6501f7a8cbe"
+        },
+        {
+          "file": "sounds/157-good-man-and-thorough.mp3",
+          "label": "Please see him, Jeffrey. He's a good man and thorough.",
+          "sha256": "a06ba0d7eba20a6c298ab51f5e2a162c9ec6f9656b64cab8b2fd48b5b08d4811"
+        },
+        {
+          "file": "sounds/171-that-had-not-occurred-to-us-dude.mp3",
+          "label": "That had not occurred to us, Dude.",
+          "sha256": "fc6e09b0a0fc91f30cb93b7ab9eb7c2e64674648cdaea625092e074555585e78"
+        },
+        {
+          "file": "sounds/174-get-you-a-toe-with-nail-polish.mp3",
+          "label": "Hell, I could get you a toe by 3:00 this afternoon with nail polish.",
+          "sha256": "21c76984452051cc5be09dec8937a549bfe9cdad13b70fef98b2e98100426cbb"
+        },
+        {
+          "file": "sounds/183-nice-marmot.mp3",
+          "label": "Nice marmot.",
+          "sha256": "3475dd677192eb950863a8f4bc99b434b8264bff4e002306069f4a0ea87028a8"
+        },
+        {
+          "file": "sounds/189-thank-you-walter.mp3",
+          "label": "Thank you, Walter.",
+          "sha256": "0a0446a122789c2994cb0aa2c78179b313a4e80b6101e6b9b073085c66bbf66e"
+        },
+        {
+          "file": "sounds/196-lets-go-get-us-a-lane.mp3",
+          "label": "Come on, Donny. Let's go get us a lane.",
+          "sha256": "d7372adef1befdbb5f4744c747d3448b93f18ab6839790f4b3d87e4d64e6d19b"
+        },
+        {
+          "file": "sounds/197-another-caucasian-gary.mp3",
+          "label": "Another Caucasian, Gary.",
+          "sha256": "a54480a20801efd5eebfb9b5c8afaf39d077b4d9c496dbeea9b7a052ed96b82a"
+        },
+        {
+          "file": "sounds/200-much-obliged.mp3",
+          "label": "Much obliged.",
+          "sha256": "3b80ffe3f9c9a7f52c0f6521eadf38e2950a2d037a1d822b31be64d021a55cf6"
+        },
+        {
+          "file": "sounds/201-i-like-your-style-dude.mp3",
+          "label": "I like your style, Dude.",
+          "sha256": "189e66af6a73e996099d85b50d7a77585d4772026d68a33a725485a168f60ccd"
+        },
+        {
+          "file": "sounds/202-i-dig-your-style-too-man.mp3",
+          "label": "I dig your style, too, man.",
+          "sha256": "5b6b3e04faa4129ef9f66825fc949b340e0ba115e7a9de7e6c534ff0fb990875"
+        },
+        {
+          "file": "sounds/204-okay-dude-have-it-your-way.mp3",
+          "label": "Okay, Dude. Have it your way.",
+          "sha256": "b1e4b974153f47f2a432cb3d7df88e58373e2627fddfa5a4b0b1a0e125cf4962"
+        },
+        {
+          "file": "sounds/219-no-problemo-man.mp3",
+          "label": "No problemo, man.",
+          "sha256": "ce3204e96288f0155083734784067cedc26497c247ab27bacdc42fb332d36e1b"
+        },
+        {
+          "file": "sounds/221-i-dig-the-way-you-do-business-man.mp3",
+          "label": "I dig the way you do business, man.",
+          "sha256": "6a121d3bf1c40d52b9e00fbd97806084be7608f8e49ea1c57a5bc1e8212652ab"
+        },
+        {
+          "file": "sounds/237-you-got-a-date-wednesday-baby.mp3",
+          "label": "You got a date Wednesday, baby!",
+          "sha256": "0f707c2c69f45539aa4d1db59e03fb6c19c8a2614a6bd66983f8e8e2dfe99d1b"
+        },
+        {
+          "file": "sounds/249-brandt-laugh.mp3",
+          "label": "Brandt's nervous laugh",
+          "sha256": "6fc6089f63a8c311aa561b699f58bf0e3cb15488f957476d19955ca7aa0dbcad"
+        }
+      ]
+    },
+    "task.complete": {
+      "sounds": [
+        {
+          "file": "sounds/012-goodnight-sweet-prince.mp3",
+          "label": "Goodnight, sweet prince.",
+          "sha256": "73901dc457258ef590ffdd3649ca7add4b96ecccd4b534073c33c80d53f4f880"
+        },
+        {
+          "file": "sounds/013-proud-we-are-of-all-of-them.mp3",
+          "label": "Little Lebowski urban achievers, yes, and proud we are of all of them.",
+          "sha256": "f4a363ec2fe3fc4f16650e22e71f9dd163f5efc8f75583566b81fd7071a4447e"
+        },
+        {
+          "file": "sounds/037-hey-at-least-im-housebroken.mp3",
+          "label": "Hey, at least I'm housebroken.",
+          "sha256": "f1e00d3d5fadb205c2d8fe0fd580f5cf4a92068281410bb2ae5bf54e9fdfd255"
+        },
+        {
+          "file": "sounds/048-rug-tied-the-room-together.mp3",
+          "label": "That rug really tied the room together, did it not?",
+          "sha256": "4dc6b20b1ba34d861a7317b1fcd91db55d6e22faed12a271fb721a066c464ddd"
+        },
+        {
+          "file": "sounds/071-way-to-go-donny.mp3",
+          "label": "Alright, way to go, Donny!",
+          "sha256": "84ec507ab0e42f8eceabe86b4a626c4d047412fef50479aefa9f9a1cf971278d"
+        },
+        {
+          "file": "sounds/156-hes-a-good-man-and-thorough.mp3",
+          "label": "He's a good man and thorough.",
+          "sha256": "49a5162cabd22660a9d116197976cc3bcc7e1fbae3af58477c34a12298626e30"
+        },
+        {
+          "file": "sounds/169-ive-got-information-man.mp3",
+          "label": "I've got information, man.",
+          "sha256": "943ac813deed90c59150cfe1c1ed970927e7795096a37b06337e4d786987d8be"
+        },
+        {
+          "file": "sounds/201-i-like-your-style-dude.mp3",
+          "label": "I like your style, Dude.",
+          "sha256": "189e66af6a73e996099d85b50d7a77585d4772026d68a33a725485a168f60ccd"
+        },
+        {
+          "file": "sounds/202-i-dig-your-style-too-man.mp3",
+          "label": "I dig your style, too, man.",
+          "sha256": "5b6b3e04faa4129ef9f66825fc949b340e0ba115e7a9de7e6c534ff0fb990875"
+        },
+        {
+          "file": "sounds/221-i-dig-the-way-you-do-business-man.mp3",
+          "label": "I dig the way you do business, man.",
+          "sha256": "6a121d3bf1c40d52b9e00fbd97806084be7608f8e49ea1c57a5bc1e8212652ab"
+        },
+        {
+          "file": "sounds/249-brandt-laugh.mp3",
+          "label": "Brandt's nervous laugh",
+          "sha256": "6fc6089f63a8c311aa561b699f58bf0e3cb15488f957476d19955ca7aa0dbcad"
+        }
+      ]
+    },
+    "task.error": {
+      "sounds": [
+        {
+          "file": "sounds/009-obviously-youre-not-a-golfer.mp3",
+          "label": "Obviously, you're not a golfer.",
+          "sha256": "09ca8e2f8e7fcbb477ed33acba0ababd63ea948dc91b1aed4692e9ea0e1f5544"
+        },
+        {
+          "file": "sounds/016-this-is-what-happens-larry.mp3",
+          "label": "This is what happens, Larry!",
+          "sha256": "513d81e0708a08abb0ec4bc5e4a9bd7b325aeb3c122ba4371ac6931bc138f77d"
+        },
+        {
+          "file": "sounds/018-over-the-line.mp3",
+          "label": "Over the line!",
+          "sha256": "cf99921aaf0ea78b7284b028815210adab5ee5c2eff3f23bf46bc43666c53e6c"
+        },
+        {
+          "file": "sounds/033-ever-thus-to-deadbeats-lebowski.mp3",
+          "label": "Ever thus to deadbeats, Lebowski.",
+          "sha256": "cdc470a7aa87c8adbdb1e8c16c76f28f94d10b7d183b9cc5b6823c3e2e620f63"
+        },
+        {
+          "file": "sounds/035-see-what-happens-lebowski.mp3",
+          "label": "See what happens, Lebowski?",
+          "sha256": "c6d1bb846c3263cdfe38eaae8869cbc44cc8c7022c8f83e0b97fcab231b118a7"
+        },
+        {
+          "file": "sounds/036-the-toilet-seats-up-man.mp3",
+          "label": "The toilet seat's up, man!",
+          "sha256": "4c2ffc9fccd09b38eb285d5adb4680d40c572434d56bafe5e0431913a175b6ae"
+        },
+        {
+          "file": "sounds/041-no-frame-of-reference-donny.mp3",
+          "label": "So you have no frame of reference here, Donny.",
+          "sha256": "ae8f1971c59f965f35d7a90650b473f1759713d94eb16235614e4c315f617285"
+        },
+        {
+          "file": "sounds/046-donny-youre-out-of-your-element.mp3",
+          "label": "Donny, you're out of your element.",
+          "sha256": "03504d76554f0fe56a5cf55e5ed0b04a0130b8c42c18d05fafdda02b3b9fdb52"
+        },
+        {
+          "file": "sounds/050-they-peed-on-your-fucking-rug.mp3",
+          "label": "They peed on your fucking rug.",
+          "sha256": "2bbf1015daf159f2babff9789c77d215d14dafc14dc75af6a38e2f1150f1f3ac"
+        },
+        {
+          "file": "sounds/061-this-aggression-will-not-stand-man.mp3",
+          "label": "This aggression will not stand, man.",
+          "sha256": "8b9e1ec608aa22bb1fee7bfe4d4a742c352802aee0c5bb7715a56f36f5a08293"
+        },
+        {
+          "file": "sounds/064-your-revolution-is-over-mr-lebowski.mp3",
+          "label": "Your revolution is over, Mr. Lebowski!",
+          "sha256": "2e03f86a5564295e6310168e91f01c03fa88ba68843328b6232041555667314d"
+        },
+        {
+          "file": "sounds/072-over-the-line-thats-a-foul.mp3",
+          "label": "I'm sorry, Smokey. You were over the line. That's a foul.",
+          "sha256": "86abcc48bb44ad637ddd1c883610e8bcd1bf2ffd2700cb9c8c7eeb97dcf835bc"
+        },
+        {
+          "file": "sounds/074-youre-entering-a-world-of-pain.mp3",
+          "label": "You're entering a world of pain.",
+          "sha256": "0d47c49f7b97303809b91f923b048f464f4f88df804d9c4e11260b85ac7c390e"
+        },
+        {
+          "file": "sounds/075-a-world-of-pain.mp3",
+          "label": "A world of pain.",
+          "sha256": "e6cdb0925dafb9fcf7f8b23f3161f31de1e2a35e8ba16d48578d9d7027d0986d"
+        },
+        {
+          "file": "sounds/076-has-the-whole-world-gone-crazy.mp3",
+          "label": "Has the whole world gone crazy?",
+          "sha256": "1ad2489339f54807a1193ad469d2d48e1037cbb807230b25d7ed3067d7b406f8"
+        },
+        {
+          "file": "sounds/077-only-one-gives-a-shit-about-rules.mp3",
+          "label": "Am I the only one around here who gives a shit about the rules?",
+          "sha256": "4e5777ed7719c7a915c29bc870d88dae96b10f8035421710161b63be8fe83789"
+        },
+        {
+          "file": "sounds/078-mark-it-zero.mp3",
+          "label": "Mark it zero!",
+          "sha256": "4511adacdc4425db8a6160e7b7cc2132eec53d8eb4d496ea9774837562d4043c"
+        },
+        {
+          "file": "sounds/089-weve-had-some-terrible-news.mp3",
+          "label": "We've had some terrible news.",
+          "sha256": "76ad9f93ca3b6e3d3b48630cb6a48b5e00c12d88e8ff9b9c4fffd893c5a93ce6"
+        },
+        {
+          "file": "sounds/109-dios-mio-man.mp3",
+          "label": "Dios mio, man.",
+          "sha256": "44facca6d36518e6d4f6c0f6bab5510fda486a81f3013c7490f600a5a3732285"
+        },
+        {
+          "file": "sounds/117-walter-what-are-you-thinking.mp3",
+          "label": "Walter, what the fuck are you thinking, man?",
+          "sha256": "f664a7246f2d02ca6e5c402a5280623cefb19960350ff6a4cfb47fc7af5dc0fa"
+        },
+        {
+          "file": "sounds/118-this-isnt-a-fucking-game-man.mp3",
+          "label": "This isn't a fucking game, man.",
+          "sha256": "128c3213e17c0b5e40130a7c85c83a9b16ff70a97d29d860156c7e05958b0e53"
+        },
+        {
+          "file": "sounds/121-dude-are-you-fucking-this-up.mp3",
+          "label": "Dude, are you fucking this up?",
+          "sha256": "abc8f76e1ef27eac6c8c277df17eced069ccb72b6f545ec9e980cebb1a7ca8cd"
+        },
+        {
+          "file": "sounds/122-you-fucked-it-up-you-fucked-it-up.mp3",
+          "label": "You fucked it up! You fucked it up!",
+          "sha256": "c79dceda412bc1b92b1a38fb6b377e27ece98e94c81e1654ba270b7d99fdba93"
+        },
+        {
+          "file": "sounds/137-gonna-kill-that-poor-woman.mp3",
+          "label": "They're gonna kill that poor woman, man!",
+          "sha256": "4c35aec7ecd4e4ca62d236ee00568a4f120d0de93a819ec1607000d5429861ab"
+        },
+        {
+          "file": "sounds/138-they-can-fucking-un-post-it.mp3",
+          "label": "They can fucking un-post it!",
+          "sha256": "5f6989c0f69351469202281661098a6b084480cc75a93739cf2ef3b7abb6a96b"
+        },
+        {
+          "file": "sounds/164-frantically-trying-to-reach-you.mp3",
+          "label": "We've been frantically trying to reach you, Dude.",
+          "sha256": "b2e83e603511fd15d55b65d1ee37c39493da512883c40c5eb5016fdb0fab6fd6"
+        },
+        {
+          "file": "sounds/165-her-life-was-in-your-hands.mp3",
+          "label": "Her life was in your hands!",
+          "sha256": "b3ed9f41bbd70c4a98d26ee44af0aecb366ad9e4388e1529c7a49d7f41067015"
+        },
+        {
+          "file": "sounds/167-plane-crashed-into-the-mountain.mp3",
+          "label": "The goddamn plane has crashed into the mountain!",
+          "sha256": "7828d81d6b5d4e59b3078e979482198225baefc4ed815c887c173c3300348a70"
+        },
+        {
+          "file": "sounds/178-this-affects-all-of-us-man.mp3",
+          "label": "C'mon, this affects all of us, man!",
+          "sha256": "aa0ad04170942c8e00b136ea355fa0c5a092a8f3bcee5acdcda3dde019c717dd"
+        },
+        {
+          "file": "sounds/184-we-believes-in-nothing.mp3",
+          "label": "We believes in nothing, Lebowski. Nothing!",
+          "sha256": "8b2ba07b2927b5c6e502b5e50d1786997628dea248bee729fde0d7377f85bab7"
+        },
+        {
+          "file": "sounds/185-we-come-back-and-cut-off-your-johnson.mp3",
+          "label": "And tomorrow, we come back and we cut off your johnson.",
+          "sha256": "fe37357426332bfdefc425f9847502660aa3467fcb31629c72494e13366a455c"
+        },
+        {
+          "file": "sounds/187-they-got-us-working-in-shifts.mp3",
+          "label": "They got us working in shifts!",
+          "sha256": "d2b0de5eb431bd245585c7945600ded6f59078f12dc26bcf6fa2e4becddc47c3"
+        },
+        {
+          "file": "sounds/191-a-fucking-park-ranger-now.mp3",
+          "label": "What are you, a fucking park ranger now?",
+          "sha256": "cee890f572c62f076b790c9371bddc375282ed4a756768b34dfcda7d4c1e4370"
+        },
+        {
+          "file": "sounds/198-friends-like-these-huh-gary.mp3",
+          "label": "Friends like these, huh, Gary?",
+          "sha256": "fd8aa15ffbc489e9ade1039013fc824e5ad79ee5f75250dff10c1b24a907bfd4"
+        },
+        {
+          "file": "sounds/208-youre-killing-your-father-larry.mp3",
+          "label": "You're killing your father, Larry.",
+          "sha256": "584a80127e9d42dd9865caaabfe7bafb46ddf4068dcb78b4773ab721d47bf7a5"
+        },
+        {
+          "file": "sounds/209-okay-time-for-plan-b.mp3",
+          "label": "Okay, time for Plan B.",
+          "sha256": "e54fb8253a4a750c5df34ba159fb31f48f76eb6e455c35635b4da196ed07bcf1"
+        },
+        {
+          "file": "sounds/210-fuck-a-stranger-in-the-ass.mp3",
+          "label": "Son, this is what happens when you fuck a stranger in the ass!",
+          "sha256": "6b3d3e7176089dacdd7199d2bf9e63510870e043f48ba8ac82d8acf3939e827e"
+        },
+        {
+          "file": "sounds/211-you-see-what-happens.mp3",
+          "label": "You see what happens?",
+          "sha256": "6087b1371a41179ab02ca737feabc3cbae298456139875ed206c58a3c037fbd1"
+        },
+        {
+          "file": "sounds/212-you-see-what-happens-larry.mp3",
+          "label": "You see what happens, Larry?",
+          "sha256": "e04b0fc53e6da7a7675bdc05d2dd289a1baa02574c164d7f8f1d5947f3e4db6b"
+        },
+        {
+          "file": "sounds/227-fucking-fascist.mp3",
+          "label": "Ow! Fucking fascist!",
+          "sha256": "19d526065cbd19929ac5d3fc91c7eede83953f3032c7a46cd8c58edc5aae0eb3"
+        },
+        {
+          "file": "sounds/238-we-got-a-man-down-dude.mp3",
+          "label": "We got a man down, Dude!",
+          "sha256": "2ce7fa94ecb60af3d48fda59eb55d3d79c1d7572c33738f01d1705fb4f18953b"
+        },
+        {
+          "file": "sounds/241-oh-shit-dude-im-sorry.mp3",
+          "label": "Oh, shit, Dude. I'm sorry.",
+          "sha256": "6a5b38805ac1f08159a8160ad9b01763c9cb0a30116fad62a895ccd334e6e65a"
+        },
+        {
+          "file": "sounds/242-a-fucking-travesty-with-you.mp3",
+          "label": "Everything's a fucking travesty with you, man!",
+          "sha256": "b73a60df8a4a077a4a5c9e36b1facd8827b2cb148b28422236635e197f5808b4"
+        },
+        {
+          "file": "sounds/247-waving-the-fucking-gun-around.mp3",
+          "label": "Yeah, waving the fucking gun around?",
+          "sha256": "d786d4fd5a92ba52806935052a0622ff97b5ed8e00ae3d0f20b7d80c8d6fba40"
+        }
+      ]
+    },
+    "input.required": {
+      "sounds": [
+        {
+          "file": "sounds/014-phones-ringing-dude.mp3",
+          "label": "Phone's ringing, Dude.",
+          "sha256": "159d8a810bb7a68d9baade0763d43e026052241b05b7639bf44d276fc7de8831"
+        },
+        {
+          "file": "sounds/020-yeah-walter-whats-your-point.mp3",
+          "label": "Yeah Walter, what's your point?",
+          "sha256": "1f8300a3c642fc4259537ee16773fcacfd47736c8f75d982f36f8276d2f45e44"
+        },
+        {
+          "file": "sounds/021-wheres-the-money-lebowski.mp3",
+          "label": "Where's the money, Lebowski?",
+          "sha256": "936a00262cdcb42bcc2430e0258c634805bfcc28d61602d0388fc03775777b58"
+        },
+        {
+          "file": "sounds/022-what-are-you-blathering-about.mp3",
+          "label": "What in God's holy name are you blathering about?",
+          "sha256": "755f8946e05f83089a1e8099a7aad99101ef1e9b0b0d1daa793f872cb3430ff0"
+        },
+        {
+          "file": "sounds/032-new-shit-has-come-to-light.mp3",
+          "label": "New shit has come to light!",
+          "sha256": "1ea730b3b37cb7f332e67875be76aad8fd8cc80e2096d9cbcf4aab5e141bc266"
+        },
+        {
+          "file": "sounds/040-listening-to-the-dudes-story.mp3",
+          "label": "Were you listening to the Dude's story, Donny?",
+          "sha256": "c74d79055f93d9cfe189cbe6bf036286ed0563058548f12b935a0baeee4fd2c2"
+        },
+        {
+          "file": "sounds/042-what-the-fuck-are-you-talking-about.mp3",
+          "label": "What the fuck are you talking about?",
+          "sha256": "d0b1ffa61ef9ba4ec621a846bfa4a7ebdaada7ba7cdf32883391adfc4f577ba0"
+        },
+        {
+          "file": "sounds/053-what-can-i-do-for-you-sir.mp3",
+          "label": "What can I do for you, sir?",
+          "sha256": "14d42e62f8313bdd1b8a6c2a01ecd435b83efeb0d958e354f9270253c2125a3e"
+        },
+        {
+          "file": "sounds/055-did-i-urinate-on-your-rug.mp3",
+          "label": "Did I urinate on your rug?",
+          "sha256": "1809acc8e865fa487fef3a3097290810a3dd86f45f087421a63849679db0feba"
+        },
+        {
+          "file": "sounds/056-do-you-speak-english-sir.mp3",
+          "label": "Hello! Do you speak English, sir?",
+          "sha256": "577d6d66f5dd6769ecb1b7a697c62bdac3486f02a21cf7de7823dd08c04b0089"
+        },
+        {
+          "file": "sounds/058-are-you-employed-mr-lebowski.mp3",
+          "label": "Are you employed, Mr. Lebowski?",
+          "sha256": "f35895ac8e83947cd67dc29f8f8e13d2e654744290aaedf41ea221ec6c17f0b4"
+        },
+        {
+          "file": "sounds/060-what-day-is-this.mp3",
+          "label": "Is this... What day is this?",
+          "sha256": "eb568e456465324e9ca81641b4353e689521700520417b4d7b4823a46a3993aa"
+        },
+        {
+          "file": "sounds/081-i-did-not-know-that.mp3",
+          "label": "I did not know that.",
+          "sha256": "238f88ef7e2a6d0ab59beb95c0b7cb39b921606dd5b48a59744f5bccd61eafbb"
+        },
+        {
+          "file": "sounds/093-you-mind-if-i-do-a-jay.mp3",
+          "label": "You mind if I do a J?",
+          "sha256": "bfb457c4c86e93198c95579c4ce69ebbb736b2385c961c6d2e4b5eb8b8c2e4ff"
+        },
+        {
+          "file": "sounds/097-why-me-man.mp3",
+          "label": "Why me, man?",
+          "sha256": "8a5e4ddb4cdc4e0d5df68c4c95a0449d984016286717173204221243005b9057"
+        },
+        {
+          "file": "sounds/098-carpet-pissers-did-this.mp3",
+          "label": "He thinks the carpet pissers did this?",
+          "sha256": "35444cedfbebaedf5ba5f6197b3b1f093a4fc0562441e76d9f21ac5153c38b70"
+        },
+        {
+          "file": "sounds/104-what-the-fuck-is-he-talking-about.mp3",
+          "label": "What the fuck is he talking about?",
+          "sha256": "095821134aad9c211b638305ed25405dd362c424325ef9f20d88a8f546075848"
+        },
+        {
+          "file": "sounds/120-where-do-you-want-us-to-go.mp3",
+          "label": "Where do you want us to go?",
+          "sha256": "b0fe1901ab98c17881e0f110a88e50b63dbf036c7050d028cc6448e6a10df228"
+        },
+        {
+          "file": "sounds/121-dude-are-you-fucking-this-up.mp3",
+          "label": "Dude, are you fucking this up?",
+          "sha256": "abc8f76e1ef27eac6c8c277df17eced069ccb72b6f545ec9e980cebb1a7ca8cd"
+        },
+        {
+          "file": "sounds/126-where-the-fuck-you-want-us-to-go.mp3",
+          "label": "Just tell me where the fuck you want us to go.",
+          "sha256": "da423fc7f5af2adddfcd29627209ddc3008cba10fa6b998984f75bb5117c7610"
+        },
+        {
+          "file": "sounds/140-wheres-your-car-dude.mp3",
+          "label": "Where's your car, Dude?",
+          "sha256": "42a1e7f52f9b950057c76f87e6665b5d0ac1a877e16669a02c5996727a13a74e"
+        },
+        {
+          "file": "sounds/143-phones-ringing-dude.mp3",
+          "label": "Phone's ringing, Dude.",
+          "sha256": "58a2646ce4fae3d53934727aa194df6c73cdd31a1ee1b3e1c69590f63d021cb0"
+        },
+        {
+          "file": "sounds/149-do-you-like-sex-mr-lebowski.mp3",
+          "label": "Do you like sex, Mr. Lebowski?",
+          "sha256": "664fdb4d5a2c64b29da7d090c495ab1db0767b69bb78b0a633b9fdd556fdcdd9"
+        },
+        {
+          "file": "sounds/150-you-mean-coitus.mp3",
+          "label": "You mean coitus?",
+          "sha256": "3f385743781f9021bb5c1e61e225794679ce78840c0182b1b6b129f2df35d378"
+        },
+        {
+          "file": "sounds/163-talk-fast-you-lousy-bum.mp3",
+          "label": "Start talking, and talk fast, you lousy bum.",
+          "sha256": "63406eaec0bed08e554a12283d8c4c440616a57a75c0461b2cdf3ca4931ab3f0"
+        },
+        {
+          "file": "sounds/164-frantically-trying-to-reach-you.mp3",
+          "label": "We've been frantically trying to reach you, Dude.",
+          "sha256": "b2e83e603511fd15d55b65d1ee37c39493da512883c40c5eb5016fdb0fab6fd6"
+        },
+        {
+          "file": "sounds/168-certain-things-have-come-to-light.mp3",
+          "label": "Certain things have come to light.",
+          "sha256": "9972d1b33b572efcb400a95d88b094a45a9c700f05c8c9db0e0946759a9bfbff"
+        },
+        {
+          "file": "sounds/170-hasnt-that-ever-occurred-to-you-man.mp3",
+          "label": "Hasn't that ever occurred to you, man?",
+          "sha256": "ae2d9017ef79d487238fcc6e54054782886a91c91e698ad6c8755bd8542cf2a1"
+        },
+        {
+          "file": "sounds/206-is-this-your-homework-larry.mp3",
+          "label": "Is this your homework, Larry?",
+          "sha256": "f9ed41af4204e89392fd05f3975d26d79af7f9bfafe972673b63f4374e9cdaa3"
+        },
+        {
+          "file": "sounds/220-whats-in-it-for-the-dude.mp3",
+          "label": "What's in it for the Dude?",
+          "sha256": "27a423057392c7165f70be38c71c798c4f65e34260ee44972b63859d8775ca85"
+        },
+        {
+          "file": "sounds/228-tell-me-about-yourself-jeffrey.mp3",
+          "label": "Tell me about yourself, Jeffrey.",
+          "sha256": "b39a02841b56f061b82fe58fcfba5c52fc6e18a3fa5f9c46c6a0302199ec6439"
+        }
+      ]
+    },
+    "resource.limit": {
+      "sounds": [
+        {
+          "file": "sounds/023-take-it-easy-man.mp3",
+          "label": "Just take it easy, man.",
+          "sha256": "b655eba0a9317d5cfcbfcd844439791c71e5370ee98e12894e7b2ea4ed2c5c65"
+        },
+        {
+          "file": "sounds/024-donny-please.mp3",
+          "label": "Donny, please.",
+          "sha256": "d9eedeb1999df3ed0f9b396604d15f7d7c90aab8253300ef5d9c7e65983f8cae"
+        },
+        {
+          "file": "sounds/026-thats-just-the-stress-talkin-man.mp3",
+          "label": "That's just the stress talkin', man.",
+          "sha256": "a907d14d10812517943b8234b46e39943e046922a2d18d55a542cb7e0ae023b6"
+        },
+        {
+          "file": "sounds/027-the-dude-minds.mp3",
+          "label": "I do mind. The Dude minds.",
+          "sha256": "124473b48321455420ab426dce48da90f8a36e33d9b7ef732f4bc807b91d2ccd"
+        },
+        {
+          "file": "sounds/034-not-on-the-rug-man.mp3",
+          "label": "Not on the rug, man.",
+          "sha256": "a4569665b334f62395b44004053b9b0ed57304f7b7522acad5b1daf7b7f3c0a0"
+        },
+        {
+          "file": "sounds/057-not-trying-to-scam-anybody.mp3",
+          "label": "Come on, man. I'm not trying to scam anybody here.",
+          "sha256": "e49281ee9f0a52f735675867a49d15565898889dd4c11920dfc3ada1b90d21e1"
+        },
+        {
+          "file": "sounds/061-this-aggression-will-not-stand-man.mp3",
+          "label": "This aggression will not stand, man.",
+          "sha256": "8b9e1ec608aa22bb1fee7bfe4d4a742c352802aee0c5bb7715a56f36f5a08293"
+        },
+        {
+          "file": "sounds/062-cannot-solve-your-problems.mp3",
+          "label": "I cannot solve your problems, sir. Only you can.",
+          "sha256": "fc7a49450089accee433e7ca1058164ad347fa463fec2336c66ed73a41997637"
+        },
+        {
+          "file": "sounds/074-youre-entering-a-world-of-pain.mp3",
+          "label": "You're entering a world of pain.",
+          "sha256": "0d47c49f7b97303809b91f923b048f464f4f88df804d9c4e11260b85ac7c390e"
+        },
+        {
+          "file": "sounds/080-hes-fragile-hes-very-fragile.mp3",
+          "label": "He's fragile. He's very fragile.",
+          "sha256": "4d20bb20c0cc20985ed1b8c97ef3530715f5df8c54643614a944369da0780f8a"
+        },
+        {
+          "file": "sounds/085-just-take-it-easy-man.mp3",
+          "label": "Just take it easy, man.",
+          "sha256": "8f6b786ac0def7b39de250caea2349166a35d65005ca00c38a7337a76accf694"
+        },
+        {
+          "file": "sounds/086-im-perfectly-calm-dude.mp3",
+          "label": "I'm perfectly calm, Dude.",
+          "sha256": "5fad6471547be13263d0701d859b2bed28e577d1ddd34f46305fe94ebc6803fa"
+        },
+        {
+          "file": "sounds/096-strong-men-also-cry.mp3",
+          "label": "Strong men also cry.",
+          "sha256": "cf96bc534cd9f3d457c06ef17574541aa0be0d9cd615d678c056565b5313d2c5"
+        },
+        {
+          "file": "sounds/097-why-me-man.mp3",
+          "label": "Why me, man?",
+          "sha256": "8a5e4ddb4cdc4e0d5df68c4c95a0449d984016286717173204221243005b9057"
+        },
+        {
+          "file": "sounds/099-well-dude-we-just-dont-know.mp3",
+          "label": "Well, Dude, we just don't know.",
+          "sha256": "ce8c4d3703a0ba35e12085185745fab7bcc28a43dcc4fb6dfb69dbfa68a324ba"
+        },
+        {
+          "file": "sounds/162-careful-man-theres-a-beverage-here.mp3",
+          "label": "Careful, man! There's a beverage here!",
+          "sha256": "25bded507233de2e76b0c888b3bb0eb46b1019cf34d51afcab504127058333b4"
+        },
+        {
+          "file": "sounds/182-this-is-a-private-residence-man.mp3",
+          "label": "This is a private residence, man.",
+          "sha256": "ce65734f5585a68d2779111b10efe135006e83367d29da4f6a29b229ab9b4b00"
+        },
+        {
+          "file": "sounds/193-need-my-fucking-johnson.mp3",
+          "label": "I don't need your fucking sympathy, man. I need my fucking johnson.",
+          "sha256": "23461485881cb3e5cabe6c77517b5ff22dbb05de19e4910803ad9ed968d4921a"
+        },
+        {
+          "file": "sounds/194-you-have-got-to-buck-up-man.mp3",
+          "label": "You have got to buck up, man!",
+          "sha256": "ca6e3b162d2d5515c446c5331ae5ca30ea6d01dd55dd627a3ffc20b6220dee03"
+        },
+        {
+          "file": "sounds/222-i-know-my-rights-man.mp3",
+          "label": "I know my rights, man.",
+          "sha256": "6a170d2718f41462487cff2c5d3d32da40a56993ee5f21e4e944c84c491f5c28"
+        },
+        {
+          "file": "sounds/223-i-want-a-fucking-lawyer-man.mp3",
+          "label": "I want a fucking lawyer, man.",
+          "sha256": "705394c026642a8b731839c36f10f124a7fd3548a76b45e8490ad8d372942e82"
+        },
+        {
+          "file": "sounds/230-thinking-become-very-uptight.mp3",
+          "label": "My thinking about this case has become very uptight.",
+          "sha256": "8a3cb5fde8f7681a031f1f115b8a9e5663983b187d44381c61fcbbbbab3187a9"
+        },
+        {
+          "file": "sounds/234-you-have-your-story-i-have-mine.mp3",
+          "label": "You have your story, I have mine.",
+          "sha256": "aa1c40c7cdfd3796dcb7c419683bdfe2f5a4c59dc0972f21499534046d128f12"
+        }
+      ]
+    },
+    "session.end": {
+      "sounds": [
+        {
+          "file": "sounds/001-the-dude-abides.mp3",
+          "label": "The Dude abides.",
+          "sha256": "bf7677e888541c4619059d6f91eba5bb786236b91ea8ece51bb8463a4dbe0799"
+        },
+        {
+          "file": "sounds/012-goodnight-sweet-prince.mp3",
+          "label": "Goodnight, sweet prince.",
+          "sha256": "73901dc457258ef590ffdd3649ca7add4b96ecccd4b534073c33c80d53f4f880"
+        },
+        {
+          "file": "sounds/063-well-fuck-it.mp3",
+          "label": "Oh, fuck it.",
+          "sha256": "4b4f1b0fdb01f73b3e3c7b09cc6ec3ff6c66e718fa0dc277979b596cfcf98740"
+        },
+        {
+          "file": "sounds/064-your-revolution-is-over-mr-lebowski.mp3",
+          "label": "Your revolution is over, Mr. Lebowski!",
+          "sha256": "2e03f86a5564295e6310168e91f01c03fa88ba68843328b6232041555667314d"
+        },
+        {
+          "file": "sounds/066-see-you-again-sometime-dude.mp3",
+          "label": "Perhaps we'll see you again sometime, Dude.",
+          "sha256": "17696991770622177cbf357958fbf25a980c18b38ee4f8a3bf5de362ef906de2"
+        },
+        {
+          "file": "sounds/195-dont-want-to-be-cheered-up.mp3",
+          "label": "I can see you don't want to be cheered up here.",
+          "sha256": "51c41823455af37688b0b240322858cbe512ffcb37ad09558fcbe5492053e994"
+        },
+        {
+          "file": "sounds/239-good-bowler-and-good-man.mp3",
+          "label": "Donny was a good bowler and a good man.",
+          "sha256": "945769d5b891f6812c73f06faa8ea18a011456f0bed5315ddc1d04a9ec4674ed"
+        },
+        {
+          "file": "sounds/240-in-your-wisdom-lord-you-took-him.mp3",
+          "label": "In your wisdom, Lord, you took him.",
+          "sha256": "f07100e4dda3528efdf245d08229b07867485ac86a8c27265f1e773dae75a848"
+        },
+        {
+          "file": "sounds/244-strikes-and-gutters-ups-and-downs.mp3",
+          "label": "Strikes and gutters, ups and downs.",
+          "sha256": "b9cb00b1b571c6ad0545521b3a83317cec0ab1698dccf09d0c0a89592aa6f50c"
+        },
+        {
+          "file": "sounds/245-gotta-get-back.mp3",
+          "label": "Well, take care, man. Gotta get back.",
+          "sha256": "4c5ac986b79ef9ad02b9a4cb5bdacd9b0907c14e2e40b26d10b8b7ed1ee51c33"
+        },
+        {
+          "file": "sounds/246-the-dude-abides.mp3",
+          "label": "The Dude abides.",
+          "sha256": "26771cc104725e01d0c080e9bdef5235243ae90806efd85fcb4a86cc7bc1a053"
+        },
+        {
+          "file": "sounds/248-guest-has-to-be-getting-along.mp3",
+          "label": "Our guest has to be getting along, Mrs. Lebowski.",
+          "sha256": "995fa24977329844a13e8bfbdad3c74c93f43219ce6323d9e84ca907038da431"
+        }
+      ]
+    },
+    "task.progress": {
+      "sounds": [
+        {
+          "file": "sounds/010-thats-fucking-interesting-man.mp3",
+          "label": "That's fucking interesting, man, that's fucking interesting.",
+          "sha256": "6b133260505af4788cd46cd1408c13b93ce4d1f2fa4930644ce51194d1bd840e"
+        },
+        {
+          "file": "sounds/032-new-shit-has-come-to-light.mp3",
+          "label": "New shit has come to light!",
+          "sha256": "1ea730b3b37cb7f332e67875be76aad8fd8cc80e2096d9cbcf4aab5e141bc266"
+        },
+        {
+          "file": "sounds/045-drawing-a-line-in-the-sand.mp3",
+          "label": "I'm talking about drawing a line in the sand, Dude.",
+          "sha256": "41aa6354d7927339f221961690ec45bc8769ee4e8638d48dc0366d2cf94a5e3b"
+        },
+        {
+          "file": "sounds/152-imagine-where-it-goes-from-here.mp3",
+          "label": "Lord, you can imagine where it goes from here.",
+          "sha256": "37b6a7a1b41bc529465786e01508839fb37da52739dc7804e290b31318dbb543"
+        },
+        {
+          "file": "sounds/166-this-is-our-concern-dude.mp3",
+          "label": "This is our concern, Dude.",
+          "sha256": "d3cf61c5a860822dbc2ab3d899dce93766b69248ca1a04294e8c7f0041127d46"
+        },
+        {
+          "file": "sounds/168-certain-things-have-come-to-light.mp3",
+          "label": "Certain things have come to light.",
+          "sha256": "9972d1b33b572efcb400a95d88b094a45a9c700f05c8c9db0e0946759a9bfbff"
+        },
+        {
+          "file": "sounds/169-ive-got-information-man.mp3",
+          "label": "I've got information, man.",
+          "sha256": "943ac813deed90c59150cfe1c1ed970927e7795096a37b06337e4d786987d8be"
+        },
+        {
+          "file": "sounds/186-boys-down-at-the-crime-lab.mp3",
+          "label": "I'll just check with the boys down at the crime lab.",
+          "sha256": "07f637894e71c1b9dfcdae661320696a1f3e3f97fc6a8ad73f17512ef4a4ceb4"
+        },
+        {
+          "file": "sounds/197-another-caucasian-gary.mp3",
+          "label": "Another Caucasian, Gary.",
+          "sha256": "a54480a20801efd5eebfb9b5c8afaf39d077b4d9c496dbeea9b7a052ed96b82a"
+        },
+        {
+          "file": "sounds/216-wave-of-the-future.mp3",
+          "label": "Wave of the future, Dude.",
+          "sha256": "986f0ccce6f46baa0b675989202fb089c73c6c1bdc28a1e0c2829d4e3ce4147d"
+        },
+        {
+          "file": "sounds/217-i-still-jerk-off-manually.mp3",
+          "label": "I still jerk off manually.",
+          "sha256": "ff5d00af298a86f135f91bf4fb0a63325c8d8cd053d3498e64a9ebd14af839c5"
+        },
+        {
+          "file": "sounds/244-strikes-and-gutters-ups-and-downs.mp3",
+          "label": "Strikes and gutters, ups and downs.",
+          "sha256": "b9cb00b1b571c6ad0545521b3a83317cec0ab1698dccf09d0c0a89592aa6f50c"
+        }
+      ]
+    },
+    "user.spam": {
+      "sounds": [
+        {
+          "file": "sounds/009-obviously-youre-not-a-golfer.mp3",
+          "label": "Obviously, you're not a golfer.",
+          "sha256": "09ca8e2f8e7fcbb477ed33acba0ababd63ea948dc91b1aed4692e9ea0e1f5544"
+        },
+        {
+          "file": "sounds/017-this-is-not-nam-there-are-rules.mp3",
+          "label": "Smokey, this is not 'Nam, this is bowling, there are rules.",
+          "sha256": "9330da82ea388cb0e9b4824277a0c836a79341a36e8f22a840b817d4f8fb817a"
+        },
+        {
+          "file": "sounds/024-donny-please.mp3",
+          "label": "Donny, please.",
+          "sha256": "d9eedeb1999df3ed0f9b396604d15f7d7c90aab8253300ef5d9c7e65983f8cae"
+        },
+        {
+          "file": "sounds/030-will-you-just-take-it-easy.mp3",
+          "label": "Will you just take it easy?",
+          "sha256": "acc4d3d58a485fd9de471f7d84c651d38d42abbf1700c0804bd3b7365a4298f2"
+        },
+        {
+          "file": "sounds/031-youre-being-very-undude.mp3",
+          "label": "Dude, come on. You're being very undude.",
+          "sha256": "9ad93afdda88ee3b134636622793bb5919c73602b48e4207cd56cd77f708e6b2"
+        },
+        {
+          "file": "sounds/041-no-frame-of-reference-donny.mp3",
+          "label": "So you have no frame of reference here, Donny.",
+          "sha256": "ae8f1971c59f965f35d7a90650b473f1759713d94eb16235614e4c315f617285"
+        },
+        {
+          "file": "sounds/046-donny-youre-out-of-your-element.mp3",
+          "label": "Donny, you're out of your element.",
+          "sha256": "03504d76554f0fe56a5cf55e5ed0b04a0130b8c42c18d05fafdda02b3b9fdb52"
+        },
+        {
+          "file": "sounds/067-oh-that-must-be-exhausting.mp3",
+          "label": "Oh, that must be exhausting.",
+          "sha256": "9e6b4846e4227a8c4654b4dd73b8911db47e8be47a03866ed4a81c8f9af30681"
+        },
+        {
+          "file": "sounds/086-im-perfectly-calm-dude.mp3",
+          "label": "I'm perfectly calm, Dude.",
+          "sha256": "5fad6471547be13263d0701d859b2bed28e577d1ddd34f46305fe94ebc6803fa"
+        },
+        {
+          "file": "sounds/102-i-am-the-walrus.mp3",
+          "label": "I Am the Walrus.",
+          "sha256": "30b84a41eb4707950430f72f7f2ef875b2ca6d7fa7755dbe7b52025964eeb086"
+        },
+        {
+          "file": "sounds/103-shut-the-fuck-up-donny.mp3",
+          "label": "Shut the fuck up, Donny!",
+          "sha256": "1518edfec4ec2c4bac56a12b24e20b0276ed41f017f6b5d1938e485515ef2a53"
+        },
+        {
+          "file": "sounds/108-are-you-ready-to-be-fucked-man.mp3",
+          "label": "Are you ready to be fucked, man?",
+          "sha256": "afac1d7844e7f9f761760662d35c6144be8183b95803641a23a1b5c166109212"
+        },
+        {
+          "file": "sounds/112-nobody-fucks-with-the-jesus.mp3",
+          "label": "Nobody fucks with the Jesus.",
+          "sha256": "fe3fb20b87a60ce5c9c8738edc9ca01da735ad98a3c7f37327ce0a520c3281c2"
+        },
+        {
+          "file": "sounds/124-dont-say-peep-doing-business.mp3",
+          "label": "Don't say peep while I'm doing business here, man.",
+          "sha256": "fd41aee35eb7e8118445ff4bc941bb471f413e543877ca74dbda29349f2f0463"
+        },
+        {
+          "file": "sounds/154-dont-be-fatuous-jeffrey.mp3",
+          "label": "Don't be fatuous, Jeffrey.",
+          "sha256": "db9169153c14f56eee4b99a7644df260223e929bd0487063db152f59c58d4b44"
+        },
+        {
+          "file": "sounds/162-careful-man-theres-a-beverage-here.mp3",
+          "label": "Careful, man! There's a beverage here!",
+          "sha256": "25bded507233de2e76b0c888b3bb0eb46b1019cf34d51afcab504127058333b4"
+        },
+        {
+          "file": "sounds/182-this-is-a-private-residence-man.mp3",
+          "label": "This is a private residence, man.",
+          "sha256": "ce65734f5585a68d2779111b10efe135006e83367d29da4f6a29b229ab9b4b00"
+        },
+        {
+          "file": "sounds/191-a-fucking-park-ranger-now.mp3",
+          "label": "What are you, a fucking park ranger now?",
+          "sha256": "cee890f572c62f076b790c9371bddc375282ed4a756768b34dfcda7d4c1e4370"
+        },
+        {
+          "file": "sounds/198-friends-like-these-huh-gary.mp3",
+          "label": "Friends like these, huh, Gary?",
+          "sha256": "fd8aa15ffbc489e9ade1039013fc824e5ad79ee5f75250dff10c1b24a907bfd4"
+        },
+        {
+          "file": "sounds/203-so-many-cuss-words.mp3",
+          "label": "Do you have to use so many cuss words?",
+          "sha256": "82ae1faa181228ec3577fc43e3be5574828805416d28b833c27ab08871a3d18c"
+        },
+        {
+          "file": "sounds/236-i-dont-fucking-care.mp3",
+          "label": "I don't fucking care!",
+          "sha256": "fb949d922d45d2d2a5e453fb02df4cb25ed82f434999b1ffee5c4d15a04aa05e"
+        },
+        {
+          "file": "sounds/242-a-fucking-travesty-with-you.mp3",
+          "label": "Everything's a fucking travesty with you, man!",
+          "sha256": "b73a60df8a4a077a4a5c9e36b1facd8827b2cb148b28422236635e197f5808b4"
+        },
+        {
+          "file": "sounds/247-waving-the-fucking-gun-around.mp3",
+          "label": "Yeah, waving the fucking gun around?",
+          "sha256": "d786d4fd5a92ba52806935052a0622ff97b5ed8e00ae3d0f20b7d80c8d6fba40"
+        },
+        {
+          "file": "sounds/250-it-dont-matter-to-jesus.mp3",
+          "label": "It don't matter to Jesus!",
+          "sha256": "f72ba67ef9114dc4dacfb85c1ef7c72de0413797270877e4ba143dbab02540ea"
+        }
+      ]
+    }
+  }
+}
