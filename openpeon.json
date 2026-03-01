@@ -2,11 +2,11 @@
   "cesp_version": "1.0",
   "name": "the-big-lebowski",
   "display_name": "The Big Lebowski",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "The Dude abides. Iconic lines from The Big Lebowski.",
   "author": {
     "name": "Taylan Aydinli",
-    "github": "taylanaydinli"
+    "github": "taylan"
   },
   "license": "CC-BY-NC-4.0",
   "language": "en",
